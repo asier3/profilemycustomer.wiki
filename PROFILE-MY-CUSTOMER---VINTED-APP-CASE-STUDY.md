@@ -1,2 +1,0 @@
-![PROFILE MY CUSTOMER ASIER RODRIGUEZ](https://user-images.githubusercontent.com/101799204/169990030-213c4558-ac62-44a7-b4c6-112311f09d36.png)
-
